@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story 💖</title>
+    <!-- Romantic, elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght=0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #fbc5d8 0%, #fbe3e6 50%, #e1e9ff 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            color: #3a3a3a;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 40px 30px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(214, 51, 132, 0.08);
+            max-width: 460px;
+            width: 100%;
+            min-height: 460px;
+            max-height: 90vh;
+            overflow-y: auto;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;
+            gap: 20px;
+        }
+
+        .active-slide {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+
+        .content-wrapper {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;
+            width: 100%;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.75rem;
+            font-weight: 500;
+            line-height: 1.5;
+            color: #2b2b2b;
+            letter-spacing: -0.01em;
+            margin: auto 0;
+        }
+
+        .letter-text {
+            font-size: 1.2rem !important; 
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        h1 span {
+            color: #d63384;
+            font-weight: 600;
+        }
+
+        .letter-tag {
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: #ff4d6d;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .date-badge {
+            background: rgba(255, 77, 109, 0.1);
+            color: #d63384;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 77, 109, 0.2);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            width: 100%;
+            margin-top: auto; 
+            padding-top: 15px;
+        }
+
+        button {
+            font-family: 'Inter', sans-serif;
+            padding: 14px 35px;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-next {
+            background-color: #ff4d6d;
+            color: white;
+            box-shadow: 0 6px 20px rgba(255, 77, 109, 0.25);
+            width: auto;
+        }
+
+        .btn-next:hover {
+            background-color: #ff758f;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255, 77, 109, 0.35);
+        }
+
+        .btn-back {
+            background-color: #6c757d;
+            color: white;
+            width: auto;
+        }
+        
+        .btn-back:hover {
+            background-color: #5a6268;
+            transform: translateY(-2px);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- START SLIDE -->
+    <div id="slide1" class="container active-slide">
+        <div class="content-wrapper">
+            <div class="letter-tag">A Walk Through Time ⏳✨</div>
+            <h1>Our Love Story Timeline 💖</h1>
+            <p style="margin-top: 10px; color: #6c757d; font-size: 0.95rem;">Tap below to relive every special moment together baby...</p>
+        </div>
+        <div class="btn-group">
+            <button class="btn-next" onclick="goToSlide('slide2')">Begin Story 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 1: FIRST TEXT -->
+    <div id="slide2" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">Where it all started 📲</div>
+            <div class="date-badge">October 10, 2025 🗓️</div>
+            <h1 class="letter-text">"The unforgettable day you sent me your very first text message... the start of something truly special baby. 🥹✨"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide1')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide3')">Next 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 2: FIRST REPLY -->
+    <div id="slide3" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">My First Reply 💬</div>
+            <div class="date-badge">October 26, 2025 🗓️</div>
+            <h1 class="letter-text">"The day I finally replied back to you... little did I know that I was texting the future love of my life. 🥰❤️"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide2')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide4')">Next 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 3: REAL CONVERSATION -->
+    <div id="slide4" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">The Spark 💫</div>
+            <div class="date-badge">March 26, 2026 🗓️</div>
+            <h1 class="letter-text">"The day we had our very first real conversation... talking for hours and realizing just how amazing you are baby. 🥹💞"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide3')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide5')">Next 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 4: SAID I LOVE YOU -->
+    <div id="slide5" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">Official & In Love 💍</div>
+            <div class="date-badge">April 26, 2026 💍</div>
+            <h1 class="letter-text">"The day I said 'I love you' to you... the happiest day ever when it became official that you are mine forever baby. 🔒❤️"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide4')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide6')">Next 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 5: 2 MONTH ANNI -->
+    <div id="slide6" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">2 Months Milestone 🎉</div>
+            <div class="date-badge">June 26, 2026 🗓️</div>
+            <h1 class="letter-text">"Our 2-month anniversary! Celebrating 60 days of loving you and dreaming about our forever together. 🥰💒"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide5')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide7')">Next 👉</button>
+        </div>
+    </div>
+
+    <!-- MILESTONE 6: 3 MONTH ANNI & MESSAGE -->
+    <div id="slide7" class="container hidden">
+        <div class="content-wrapper">
+            <div class="letter-tag">TODAY'S SPECIAL MILESTONE 🎆</div>
+            <div class="date-badge" style="background: #ff4d6d; color: white;">July 26, 2026 ✈️🇹🇭</div>
+            <h1 style="font-size: 1.5rem; margin-bottom: 15px; color: #d63384;">Happy 3 Months Anniversary! 🎉♾️</h1>
+            <h1 class="letter-text">"Happy Anniversary my love! I love you so so much and safe travels baby okay? Have fun in Bangkok. Mmmmwahhh"</h1>
+        </div>
+        <div class="btn-group">
+            <button class="btn-back" onclick="goToSlide('slide6')">👈 Back</button>
+            <button class="btn-next" onclick="goToSlide('slide1')" style="background-color: #6c757d; box-shadow: none;">Replay 🔄</button>
+        </div>
+    </div>
+
+    <script>
+        function goToSlide(slideId) {
+            const containers = document.querySelectorAll('.container');
+            containers.forEach(container => {
+                container.classList.add('hidden');
+                container.classList.remove('active-slide');
+            });
+            
+            const target = document.getElementById(slideId);
+            if (target) {
+                target.classList.remove('hidden');
+                target.classList.add('active-slide');
+                target.scrollTop = 0; 
+            }
+        }
+    </script>
+</body>
+</html>
